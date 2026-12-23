@@ -1,5 +1,5 @@
 *{box-sizing:border-box;margin:0}[hidden]{display:none!important}
-body{background:url(images/cardboard.jpg);height:100vh;height:100dvh;overflow:hidden;font-family:Georgia,serif}
+body{background:url(cardboard.jpg);height:100vh;height:100dvh;overflow:hidden;font-family:Georgia,serif}
 #stage{perspective:2600px;filter:drop-shadow(0 14px 22px #3a220f80);position:absolute;left:50%;top:50%;width:1366px;height:768px}
 .slide{position:absolute;inset:0;visibility:hidden;isolation:isolate;border-radius:14px;overflow:hidden;background:#fbd3e2}
 .slide.on{visibility:visible;z-index:1}
@@ -24,7 +24,7 @@ button{font:inherit;cursor:pointer}.hot,.pic{position:absolute;background:none;b
 .bit{position:absolute;top:-30px;font-size:26px;animation:fall 3.5s linear forwards}@keyframes fall{to{transform:translateY(820px) rotate(360deg)}}
 .line{clip-path:inset(0 100% 0 0)}.on .line{animation:type var(--t) steps(var(--n)) var(--d,.8s) forwards}@keyframes type{to{clip-path:inset(0)}}
 #choso{left:50%;bottom:0;height:690px;translate:-50% 0;pointer-events:none}
-#scroll{display:none;z-index:3;position:absolute;inset:0;overflow-y:auto;background:url(images/cardboard.jpg);text-align:center;padding:12px 0 40px}
+#scroll{display:none;z-index:3;position:absolute;inset:0;overflow-y:auto;background:url(cardboard.jpg);text-align:center;padding:12px 0 40px}
 .col{width:100%;max-width:920px;margin:0 auto 12px;overflow:hidden;position:relative}.col img{position:absolute;width:214%;max-width:none}
 .a{aspect-ratio:638/698}.a img{left:-5%;top:-10%}.b{aspect-ratio:638/560}.b img{left:-108%;top:0}
 .a img{width:214.1%}

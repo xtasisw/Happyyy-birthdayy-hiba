@@ -19,7 +19,7 @@ const spots=[['red',536,262],['pink',601,122],['yellow',640,54],['red',553,512],
 const CX=932,CY=305,RX=168,RY=72;let placed=0;
 spots.forEach(([c,x,y])=>{
   const el=document.createElement('div');el.className='candle decor';
-  el.innerHTML=`<img class="s" src="images/stick-${c}.png" alt="${c} candle"><img class="f" src="images/flame-${c}.png" alt="">`;
+  el.innerHTML=`<img class="s" src="stick-${c}.png" alt="${c} candle"><img class="f" src="flame-${c}.png" alt="">`;
   const put=(l,t)=>{el.style.left=l+'px';el.style.top=t+'px'};put(x,y);$('#candles').append(el);
   let d;
   el.onpointerdown=e=>{if(!el.classList.contains('decor')||out||placed===9)return;e.preventDefault();el.setPointerCapture(e.pointerId);
@@ -67,7 +67,7 @@ function extinguish(){if(out)return;out=true;stop();theme.pause();yay.currentTim
   setTimeout(()=>{$('#msg').textContent='Yay! Happy birthday, Biba! I hope your wish comes true ♡';$('#cakeNext').hidden=false;
     confetti($('#game'))},1000)}
 
-const audio=n=>new Audio(`sounds/${n}.mp3`), theme=audio('theme'), yay=audio('yay');
+const audio=n=>new Audio(`${n}.mp3`), theme=audio('theme'), yay=audio('yay');
 theme.loop=true;theme.volume=.45;yay.onended=resume;
 let song=null,cover=null,unlocked=false;
 function resume(){if(!song)theme.play().catch(()=>{})}
